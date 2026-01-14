@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.password-container{
+    background-color:rgb(77, 147, 221);
+    width: 500px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    margin: 10px;
+}
+
+.input{
+    border: none;
+    background-color:transparent;
+    outline: none;
+    font-size: 22px;
+    letter-spacing: 4px;
+}
+
+.input::placeholder{
+    letter-spacing: 0px;
+}
+
+.input-container{
+    border: solid 2px black;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ri-file-copy-line{
+    font-size: 24px;
+    cursor: pointer;
+    opacity: .3;
+}
+
+.ri-file-copy-line:hover{
+    opacity: .8;
+}
+
+.btn{
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: none;
+}
+
+.btn:hover{
+    box-shadow: 0 4px 9px rgba(54, 53, 53, 0.3);
+}
+
+.btn:active{
+    box-shadow: none;
+    transform: scale(0.99);
+}
+
+.alert-container{
+    position: fixed;
+    width: 300px;
+    height: 50px;
+    background-color:lightgreen;
+    right: 20px;
+    bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    transition: 0.4s;
+}
+
+.active.alert-container{
+    right: -300px;
+}
